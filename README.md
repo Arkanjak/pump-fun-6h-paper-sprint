@@ -5,8 +5,8 @@
 ![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81/Arkanjak/pump-fun-6h-paper-sprint/reward.svg)
 
 Deterministic paper-trading bot for make.fun's `pumpfun-replay/v2` harness
-(competition: https://make.fun — Pump.fun 6h Paper Sprint: Free Entry Trading
-Bot Arena). Paper money only; no real funds are traded.
+(competition: [Pump.fun 6h Paper Sprint: Free Entry Trading Bot Arena](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81)).
+Paper money only; no real funds are traded.
 
 ## Strategy
 
